@@ -48,8 +48,8 @@ function renderMailer($args) {
         }
 
         /* // Redirect to prevent resubmission */
-        /* header("Location: " . $_SERVER['REQUEST_URI']); */
-        /* exit; */
+        header("Location: " . $_SERVER['REQUEST_URI']);
+        die;
     }
 
     // Get current page content
@@ -118,7 +118,6 @@ function sendSmtpEmail($fromEmail, $fromName, $subject, $message) {
     $toEmail = getenv('TO_EMAIL') ?: 'recipient@example.com'; // Where messages will be sent
 
     $mail = new PHPMailer(true);
-
     try {
         // SMTP settings
         $mail->isSMTP();
@@ -142,7 +141,7 @@ function sendSmtpEmail($fromEmail, $fromName, $subject, $message) {
         $mail->send();
         return true;
     } catch (Exception $e) {
-        return $mail->ErrorInfo;
+        return $mail->ErrorInfo . $e;
     }
 }
 

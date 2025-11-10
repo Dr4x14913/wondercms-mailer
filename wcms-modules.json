@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "plugins": {
+        "wondercms-mailer": {
+            "name": "Wondercms mailer",
+            "repo": "https://github.com/Dr4x14913/wondercms-mailer/tree/master",
+            "zip": "https://github.com/Dr4x14913/wondercms-mailer/archive/master.zip",
+            "summary": "mailer using phpmailer",
+            "version": "3.5.0",
+            "image": "https://raw.githubusercontent.com/Dr4x14913/wondercms-mailer/master/preview.jpg"
+        }
+    }
+}
+

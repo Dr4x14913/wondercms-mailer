@@ -1,0 +1,56 @@
+.mailer-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 1rem;
+    border-radius: 10px;
+    background: #f9f9f9;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.mailer-field {
+    margin-bottom: 1rem;
+}
+
+.mailer-field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.mailer-field input,
+.mailer-field textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.mailer-submit-btn {
+    padding: 0.7rem 1.2rem;
+    background: #007BFF;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.mailer-submit-btn:hover {
+    background: #0056b3;
+}
+
+.mailer-success {
+    background: #d4edda;
+    color: #155724;
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.mailer-error {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 0.5rem;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
